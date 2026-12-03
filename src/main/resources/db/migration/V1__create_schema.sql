@@ -10,7 +10,7 @@ CREATE TABLE address
     zip_code     VARCHAR(8)   NOT NULL,
 
     CONSTRAINT pk_address PRIMARY KEY (id),
-    CONSTRAINT ck_state CHECK (crm_uf ~ '^(?:A[CLMP]|BA|CE|DF|ES|GO|M[AGST]|P[ABEIR]|R[JNORS]|S[CEP]|TO)$')
+    CONSTRAINT ck_state CHECK (state ~ '^(?:A[CLMP]|BA|CE|DF|ES|GO|M[AGST]|P[ABEIR]|R[JNORS]|S[CEP]|TO)$')
 );
 
 CREATE TABLE person
